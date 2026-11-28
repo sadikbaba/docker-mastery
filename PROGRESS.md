@@ -9,8 +9,8 @@ Status definitions:
 
 | Module | Subject | Status |
 |---|---|---|
-| 00 | Docker Foundations | NOT STARTED |
-| 01 | Building Your Own Docker Images | NOT STARTED |
+| 00 | Docker Foundations | FINISHED |
+| 01 | Building Your Own Docker Images | CURRENT |
 | 02 | Existing Images and Image Selection | NOT STARTED |
 | 03 | Static Websites in Containers | NOT STARTED |
 | 04 | Container Runtime and Management | NOT STARTED |

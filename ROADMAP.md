@@ -1,4 +1,4 @@
-# Docker Mastery  Complete Roadmap
+# Docker Mastery sudo docker ps -a Complete Roadmap
 
 ## Course Objective
 
@@ -11,7 +11,7 @@ Understand → Reason → Implement → Verify → Troubleshoot.
 
 ---
 
-# Module 00  Docker Foundations
+# Module 00 sudo docker ps -a Docker Foundations
 
 Goal: Understand Docker and its architecture.
 
@@ -36,7 +36,7 @@ Docker Engine and image registry.
 
 ---
 
-# Module 01  Building Your Own Docker Images
+# Module 01 sudo docker ps -a Building Your Own Docker Images
 
 Goal: Create custom Docker images.
 
@@ -62,7 +62,7 @@ and explain its instructions.
 
 ---
 
-# Module 02  Existing Images and Image Selection
+# Module 02 sudo docker ps -a Existing Images and Image Selection
 
 Goal: Understand and select existing images.
 
@@ -86,7 +86,7 @@ and explain the decision.
 
 ---
 
-# Module 03  Running Static Websites in Containers
+# Module 03 sudo docker ps -a Running Static Websites in Containers
 
 Goal: Run HTML websites using Docker.
 
@@ -111,7 +111,7 @@ Run a static website entirely through Docker.
 
 ---
 
-# Module 04  Container Runtime and Management
+# Module 04 sudo docker ps -a Container Runtime and Management
 
 Goal: Understand container execution and lifecycle.
 
@@ -137,7 +137,7 @@ and filesystem problems.
 
 ---
 
-# Module 05  Multi-Container Applications
+# Module 05 sudo docker ps -a Multi-Container Applications
 
 Goal: Run Django and PostgreSQL separately.
 
@@ -164,7 +164,7 @@ Operate the two-container application without Compose.
 
 ---
 
-# Module 06  Docker Compose
+# Module 06 sudo docker ps -a Docker Compose
 
 Goal: Manage multi-container applications with Compose.
 
@@ -191,7 +191,7 @@ and verify that it works.
 
 ---
 
-# Module 07  Docker Mastery Capstone
+# Module 07 sudo docker ps -a Docker Mastery Capstone
 
 Goal: Demonstrate independent Docker knowledge.
 
