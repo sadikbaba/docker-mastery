@@ -28,3 +28,12 @@ Lesson: Not started
 Record actual practical exercises and verification results here.
 
 Do not mark a module complete without evidence.
+
+
+Build custom Docker image	Pending
+Inspect built image	Pending
+Run container	Pending
+Publish container port	Pending
+Open website in browser	Pending
+Test logs and troubleshooting	Pending
+Update HTML and rebuild image
