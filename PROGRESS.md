@@ -10,13 +10,13 @@ Status definitions:
 | Module | Subject | Status |
 |---|---|---|
 | 00 | Docker Foundations | FINISHED |
-| 01 | Building Your Own Docker Images | CURRENT |
-| 02 | Existing Images and Image Selection | NOT STARTED |
-| 03 | Static Websites in Containers | NOT STARTED |
-| 04 | Container Runtime and Management | NOT STARTED |
-| 05 | Multi-Container Applications | NOT STARTED |
-| 06 | Docker Compose | NOT STARTED |
-| 07 | Docker Mastery Capstone | NOT STARTED |
+| 01 | Building Your Own Docker Images | FINISHED |
+| 02 | Existing Images and Image Selection | FINISHED |
+| 03 | Static Websites in Containers | FINISHED |
+| 04 | Container Runtime and Management | FINISHED |
+| 05 | Multi-Container Applications | FINISHED |
+| 06 | Docker Compose | FINISHED |
+| 07 | Docker Mastery Capstone | FINISHED |
 
 ## Current position
 
